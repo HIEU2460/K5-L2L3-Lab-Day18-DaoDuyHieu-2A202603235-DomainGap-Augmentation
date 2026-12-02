@@ -1,7 +1,7 @@
 # Báo cáo Day 18
 
 Mã số: 2A202603235
-Link fork GitHub: https://github.com/HIEU2460/K5-L2L3-Lab-Day18-2A202603235-DaoDuyHieu-DomainGap-Augmentation
+Link fork GitHub: https://github.com/HIEU2460/K5-L2L3-Lab-Day18-DaoDuyHieu-2A202603235-DomainGap-Augmentation.git
 Nơi train và thiết bị (CPU/GPU): Máy cá nhân, NVIDIA GeForce RTX 4050 Laptop GPU
 
 ## 1. Dữ liệu và rà nhãn
