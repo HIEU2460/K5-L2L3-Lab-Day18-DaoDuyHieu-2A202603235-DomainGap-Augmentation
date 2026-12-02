@@ -1,0 +1,79 @@
+{
+  "name": "thu2_mix100",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Giảm còn 100 ảnh synthetic để kiểm tra tỷ lệ mô phỏng thấp hơn có hạn chế domain gap hay không.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 90,
+  "labels": "bf3c937ec596",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 33,
+        "tp": 10,
+        "fp": 3,
+        "ap50": 44.8,
+        "recall": 30.3,
+        "precision": 76.9
+      },
+      "car": {
+        "support": 106,
+        "tp": 64,
+        "fp": 10,
+        "ap50": 67.2,
+        "recall": 60.4,
+        "precision": 86.5
+      },
+      "all": {
+        "support": 139,
+        "tp": 74,
+        "fp": 13,
+        "ap50": 56.0,
+        "recall": 53.2,
+        "precision": 85.1
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 0,
+        "ap50": 99.6,
+        "recall": 96.2,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 0,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 100.0
+      }
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "name": "thu4_mosaic",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Thêm mosaic với xác suất 0.5 để tăng đa dạng bố cục và hỗ trợ học các vật thể nhỏ ở xa.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "mosaic": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 88,
+  "labels": "bf3c937ec596",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 33,
+        "tp": 14,
+        "fp": 5,
+        "ap50": 63.4,
+        "recall": 42.4,
+        "precision": 73.7
+      },
+      "car": {
+        "support": 106,
+        "tp": 62,
+        "fp": 18,
+        "ap50": 65.7,
+        "recall": 58.5,
+        "precision": 77.5
+      },
+      "all": {
+        "support": 139,
+        "tp": 76,
+        "fp": 23,
+        "ap50": 64.5,
+        "recall": 54.7,
+        "precision": 76.8
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.9,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}
