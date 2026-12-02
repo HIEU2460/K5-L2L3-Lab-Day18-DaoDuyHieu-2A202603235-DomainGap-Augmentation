@@ -67,7 +67,7 @@ Giữ trọng số, `work/` và `ket_qua.zip` trên máy. Sau đó:
 
 ```bash
 git commit -m "Day 18: nộp bài"
-git push
+git push 
 ```
 
 Mở link fork trong cửa sổ ẩn danh để kiểm quyền xem, rồi dán link vào mục Day 18 trên LMS.
